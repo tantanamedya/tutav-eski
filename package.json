@@ -1,0 +1,13 @@
+{
+  "name": "tutav-eski",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static mirror of tutav.org.tr",
+  "scripts": {
+    "start": "serve -l 3000",
+    "mirror": "python3 mirror.py"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
